@@ -1,0 +1,1185 @@
+{
+  "Apple___Apple_scab": {
+    "common_name": "Apple Scab",
+    "crop": "Apple",
+    "cause": "Fungal — Venturia inaequalis",
+    "type": "Fungal",
+    "symptoms": [
+      "Olive-green to black spots on leaves and fruit",
+      "Velvety texture on spots",
+      "Leaves curl and drop early",
+      "Fruit becomes cracked and deformed"
+    ],
+    "severity": "High",
+    "spread_conditions": "Cool wet weather (18-24°C), high humidity, spring rainfall",
+    "medicines": [
+      {"name": "Mancozeb 75% WP", "dose": "2.5g per litre", "frequency": "Every 10 days", "type": "Chemical"},
+      {"name": "Captan 50% WP", "dose": "2g per litre", "frequency": "Every 7-10 days", "type": "Chemical"},
+      {"name": "Myclobutanil", "dose": "1ml per litre", "frequency": "Every 14 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Neem oil spray (5ml per litre)",
+      "Sulfur dust application",
+      "Bordeaux mixture (1%)"
+    ],
+    "prevention": [
+      "Plant scab-resistant apple varieties",
+      "Rake and destroy fallen leaves in autumn",
+      "Prune trees to improve air circulation",
+      "Apply preventive fungicide spray before bud break",
+      "Avoid overhead irrigation"
+    ],
+    "best_spray_time": "Early morning or evening, avoid hot midday sun",
+    "do_not": [
+      "Do not leave infected leaves on ground",
+      "Do not overhead irrigate",
+      "Do not plant trees in poorly drained soil"
+    ]
+  },
+
+  "Apple___Black_rot": {
+    "common_name": "Apple Black Rot",
+    "crop": "Apple",
+    "cause": "Fungal — Botryosphaeria obtusa",
+    "type": "Fungal",
+    "symptoms": [
+      "Brown to black rotting on fruit",
+      "Purple-bordered leaf spots (frog-eye spots)",
+      "Cankers on branches with peeling bark",
+      "Mummified fruits remaining on tree"
+    ],
+    "severity": "High",
+    "spread_conditions": "Warm humid weather (20-30°C), wounds on fruit or bark",
+    "medicines": [
+      {"name": "Thiophanate-methyl", "dose": "1.5g per litre", "frequency": "Every 10-14 days", "type": "Chemical"},
+      {"name": "Captan 50% WP", "dose": "2g per litre", "frequency": "Every 10 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Copper-based fungicide spray",
+      "Neem oil (5ml per litre)",
+      "Remove and destroy mummified fruits"
+    ],
+    "prevention": [
+      "Remove all mummified fruits from tree and ground",
+      "Prune out dead and cankered wood",
+      "Avoid injuring bark during pruning",
+      "Maintain tree vigor with proper fertilization",
+      "Apply dormant copper spray before bud break"
+    ],
+    "best_spray_time": "Early morning",
+    "do_not": [
+      "Do not leave mummified fruits on tree",
+      "Do not make large pruning wounds unnecessarily",
+      "Do not over-fertilize with nitrogen"
+    ]
+  },
+
+  "Apple___Cedar_apple_rust": {
+    "common_name": "Cedar Apple Rust",
+    "crop": "Apple",
+    "cause": "Fungal — Gymnosporangium juniperi-virginianae",
+    "type": "Fungal",
+    "symptoms": [
+      "Bright yellow-orange spots on upper leaf surface",
+      "Tube-like structures on underside of leaves",
+      "Premature leaf drop",
+      "Fruit may develop rust spots"
+    ],
+    "severity": "Moderate",
+    "spread_conditions": "Requires alternate host (cedar/juniper trees nearby), wet spring",
+    "medicines": [
+      {"name": "Myclobutanil", "dose": "1ml per litre", "frequency": "Every 7-10 days during infection period", "type": "Chemical"},
+      {"name": "Mancozeb 75% WP", "dose": "2.5g per litre", "frequency": "Every 10 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Sulfur-based fungicide",
+      "Neem oil spray (5ml per litre)"
+    ],
+    "prevention": [
+      "Plant rust-resistant apple varieties",
+      "Remove nearby cedar or juniper trees if possible",
+      "Apply fungicide at pink bud stage",
+      "Monitor forecasts for infection periods"
+    ],
+    "best_spray_time": "Early morning, begin at pink bud stage",
+    "do_not": [
+      "Do not plant cedars near apple orchards",
+      "Do not skip early-season sprays"
+    ]
+  },
+
+  "Apple___healthy": {
+    "common_name": "Healthy Apple",
+    "crop": "Apple",
+    "cause": "N/A",
+    "type": "Healthy",
+    "symptoms": ["No disease symptoms", "Green healthy leaves", "Normal fruit development"],
+    "severity": "None",
+    "spread_conditions": "N/A",
+    "medicines": [],
+    "organic_alternatives": ["Continue regular maintenance"],
+    "prevention": [
+      "Maintain regular fertilization schedule",
+      "Monitor weekly for early signs of disease",
+      "Ensure proper irrigation and drainage",
+      "Prune annually for good air circulation"
+    ],
+    "best_spray_time": "N/A",
+    "do_not": ["Do not over-irrigate", "Do not over-fertilize with nitrogen"]
+  },
+
+  "Blueberry___healthy": {
+    "common_name": "Healthy Blueberry",
+    "crop": "Blueberry",
+    "cause": "N/A",
+    "type": "Healthy",
+    "symptoms": ["No disease symptoms", "Healthy green foliage"],
+    "severity": "None",
+    "spread_conditions": "N/A",
+    "medicines": [],
+    "organic_alternatives": ["Regular mulching with acidic compost"],
+    "prevention": [
+      "Maintain soil pH between 4.5 and 5.5",
+      "Mulch around plants to retain moisture",
+      "Monitor for pests regularly",
+      "Prune dead wood annually"
+    ],
+    "best_spray_time": "N/A",
+    "do_not": ["Do not allow soil pH to rise above 6.0"]
+  },
+
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "common_name": "Cherry Powdery Mildew",
+    "crop": "Cherry",
+    "cause": "Fungal — Podosphaera clandestina",
+    "type": "Fungal",
+    "symptoms": [
+      "White powdery coating on leaves and shoots",
+      "Curled and distorted young leaves",
+      "Stunted shoot growth",
+      "Premature leaf drop in severe cases"
+    ],
+    "severity": "Moderate",
+    "spread_conditions": "Warm dry days with cool nights (20-27°C), high humidity at night",
+    "medicines": [
+      {"name": "Sulfur 80% WP", "dose": "3g per litre", "frequency": "Every 10-14 days", "type": "Chemical"},
+      {"name": "Hexaconazole", "dose": "1ml per litre", "frequency": "Every 14 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Neem oil (5ml per litre) weekly spray",
+      "Baking soda solution (5g per litre)",
+      "Potassium bicarbonate spray"
+    ],
+    "prevention": [
+      "Prune to improve air circulation",
+      "Avoid excessive nitrogen fertilization",
+      "Plant in sunny locations",
+      "Remove infected shoots promptly"
+    ],
+    "best_spray_time": "Early morning",
+    "do_not": [
+      "Do not apply sulfur when temperature exceeds 32°C",
+      "Do not over-irrigate foliage"
+    ]
+  },
+
+  "Cherry_(including_sour)___healthy": {
+    "common_name": "Healthy Cherry",
+    "crop": "Cherry",
+    "cause": "N/A",
+    "type": "Healthy",
+    "symptoms": ["No disease symptoms", "Dark green healthy leaves"],
+    "severity": "None",
+    "spread_conditions": "N/A",
+    "medicines": [],
+    "organic_alternatives": ["Regular compost application"],
+    "prevention": [
+      "Prune annually for airflow",
+      "Monitor for brown rot during fruit development",
+      "Maintain proper irrigation"
+    ],
+    "best_spray_time": "N/A",
+    "do_not": ["Do not leave fallen fruits on ground"]
+  },
+
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "common_name": "Gray Leaf Spot",
+    "crop": "Corn / Maize",
+    "cause": "Fungal — Cercospora zeae-maydis",
+    "type": "Fungal",
+    "symptoms": [
+      "Rectangular grayish-tan lesions on leaves",
+      "Lesions run parallel to leaf veins",
+      "Lesions may merge causing large dead areas",
+      "Lower leaves affected first"
+    ],
+    "severity": "High",
+    "spread_conditions": "Warm humid weather (25-30°C), high humidity, minimum tillage fields",
+    "medicines": [
+      {"name": "Azoxystrobin", "dose": "1ml per litre", "frequency": "At disease onset, repeat after 14 days", "type": "Chemical"},
+      {"name": "Propiconazole", "dose": "1ml per litre", "frequency": "Every 14 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Trichoderma-based biocontrol agents",
+      "Neem cake soil application"
+    ],
+    "prevention": [
+      "Plant resistant hybrid varieties",
+      "Practice crop rotation (avoid continuous maize)",
+      "Deep plowing to bury infected residue",
+      "Ensure proper plant spacing for airflow"
+    ],
+    "best_spray_time": "Early morning, apply at tasseling stage",
+    "do_not": [
+      "Do not grow maize continuously on same land",
+      "Do not plant in poorly drained fields"
+    ]
+  },
+
+  "Corn_(maize)___Common_rust_": {
+    "common_name": "Common Corn Rust",
+    "crop": "Corn / Maize",
+    "cause": "Fungal — Puccinia sorghi",
+    "type": "Fungal",
+    "symptoms": [
+      "Cinnamon-brown pustules on both leaf surfaces",
+      "Pustules rupture releasing powdery rust spores",
+      "Leaves turn yellow and die in severe cases",
+      "Pustules scattered randomly on leaf"
+    ],
+    "severity": "Moderate to High",
+    "spread_conditions": "Cool temperatures (16-23°C), high humidity, wind dispersal of spores",
+    "medicines": [
+      {"name": "Mancozeb 75% WP", "dose": "2.5g per litre", "frequency": "Every 10 days", "type": "Chemical"},
+      {"name": "Propiconazole", "dose": "1ml per litre", "frequency": "Every 14 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Sulfur dust application",
+      "Neem oil spray (5ml per litre)"
+    ],
+    "prevention": [
+      "Plant rust-resistant hybrid varieties",
+      "Early planting to avoid peak rust season",
+      "Balanced fertilization — avoid excess nitrogen",
+      "Monitor fields regularly from seedling stage"
+    ],
+    "best_spray_time": "Early morning at first sign of pustules",
+    "do_not": [
+      "Do not plant susceptible varieties in high-risk areas",
+      "Do not delay spraying once pustules appear"
+    ]
+  },
+
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "common_name": "Northern Corn Leaf Blight",
+    "crop": "Corn / Maize",
+    "cause": "Fungal — Exserohilum turcicum",
+    "type": "Fungal",
+    "symptoms": [
+      "Long cigar-shaped grayish-green to tan lesions",
+      "Lesions 2.5 to 15 cm long",
+      "Dark spore masses visible on lesions",
+      "Severe infection causes complete leaf death"
+    ],
+    "severity": "High",
+    "spread_conditions": "Moderate temperatures (18-27°C), prolonged leaf wetness, cloudy weather",
+    "medicines": [
+      {"name": "Azoxystrobin + Propiconazole", "dose": "1ml per litre", "frequency": "At disease onset", "type": "Chemical"},
+      {"name": "Mancozeb 75% WP", "dose": "2.5g per litre", "frequency": "Every 10 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Trichoderma viride application",
+      "Neem-based sprays"
+    ],
+    "prevention": [
+      "Use resistant hybrid varieties",
+      "Crop rotation with non-host crops",
+      "Balanced fertilization",
+      "Destroy crop debris after harvest"
+    ],
+    "best_spray_time": "Early morning, apply before tasseling",
+    "do_not": [
+      "Do not plant in fields with history of NCLB without rotation",
+      "Do not skip crop rotation"
+    ]
+  },
+
+  "Corn_(maize)___healthy": {
+    "common_name": "Healthy Corn",
+    "crop": "Corn / Maize",
+    "cause": "N/A",
+    "type": "Healthy",
+    "symptoms": ["No disease symptoms", "Dark green healthy leaves"],
+    "severity": "None",
+    "spread_conditions": "N/A",
+    "medicines": [],
+    "organic_alternatives": ["Regular compost and balanced fertilization"],
+    "prevention": [
+      "Practice crop rotation",
+      "Monitor weekly for early disease signs",
+      "Maintain soil health with organic matter"
+    ],
+    "best_spray_time": "N/A",
+    "do_not": ["Do not over-water"]
+  },
+
+  "Grape___Black_rot": {
+    "common_name": "Grape Black Rot",
+    "crop": "Grape",
+    "cause": "Fungal — Guignardia bidwellii",
+    "type": "Fungal",
+    "symptoms": [
+      "Tan to brown circular leaf spots with dark borders",
+      "Black shriveled mummified berries",
+      "Small black pycnidia visible in spots",
+      "Infected berries become hard raisin-like"
+    ],
+    "severity": "Very High",
+    "spread_conditions": "Warm wet weather (26-29°C), rain splash dispersal",
+    "medicines": [
+      {"name": "Mancozeb 75% WP", "dose": "2.5g per litre", "frequency": "Every 10-14 days", "type": "Chemical"},
+      {"name": "Myclobutanil", "dose": "1ml per litre", "frequency": "Every 14 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Copper oxychloride spray (3g per litre)",
+      "Bordeaux mixture (1%)"
+    ],
+    "prevention": [
+      "Remove and destroy mummified berries",
+      "Prune for good canopy airflow",
+      "Apply fungicide from bud break",
+      "Train vines to improve air circulation"
+    ],
+    "best_spray_time": "Early morning, begin at bud break",
+    "do_not": [
+      "Do not leave mummified berries on vine",
+      "Do not allow dense canopy growth"
+    ]
+  },
+
+  "Grape___Esca_(Black_Measles)": {
+    "common_name": "Esca / Black Measles",
+    "crop": "Grape",
+    "cause": "Fungal Complex — Phaeomoniella chlamydospora, Phaeoacremonium spp.",
+    "type": "Fungal",
+    "symptoms": [
+      "Tiger-stripe pattern on leaves (yellow/red between veins)",
+      "Dark spots on berries (measles appearance)",
+      "Internal wood discoloration when cut",
+      "Sudden vine collapse (apoplexy) in severe cases"
+    ],
+    "severity": "Very High — can kill vine",
+    "spread_conditions": "Enters through pruning wounds, older vines more susceptible",
+    "medicines": [
+      {"name": "Thiophanate-methyl", "dose": "1.5g per litre", "frequency": "Apply to pruning wounds", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Trichoderma paste on pruning wounds",
+      "Natural wound sealants"
+    ],
+    "prevention": [
+      "Protect pruning wounds immediately with fungicide paste",
+      "Prune during dry weather",
+      "Remove and burn infected wood",
+      "Use clean sanitized pruning tools"
+    ],
+    "best_spray_time": "Apply wound protectant immediately after pruning",
+    "do_not": [
+      "Do not leave pruning wounds unprotected",
+      "Do not prune during rain",
+      "Do not reuse infected wooden stakes"
+    ]
+  },
+
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "common_name": "Grape Leaf Blight",
+    "crop": "Grape",
+    "cause": "Fungal — Isariopsis clavispora",
+    "type": "Fungal",
+    "symptoms": [
+      "Irregular dark brown spots on leaves",
+      "Spots with yellow halo",
+      "Premature defoliation",
+      "Affects leaves and petioles"
+    ],
+    "severity": "Moderate",
+    "spread_conditions": "High humidity, warm weather, poor air circulation",
+    "medicines": [
+      {"name": "Copper oxychloride", "dose": "3g per litre", "frequency": "Every 10-14 days", "type": "Chemical"},
+      {"name": "Mancozeb 75% WP", "dose": "2.5g per litre", "frequency": "Every 10 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Bordeaux mixture (1%)",
+      "Neem oil spray (5ml per litre)"
+    ],
+    "prevention": [
+      "Improve canopy air circulation by pruning",
+      "Avoid overhead irrigation",
+      "Remove infected leaves promptly",
+      "Apply preventive copper sprays"
+    ],
+    "best_spray_time": "Early morning",
+    "do_not": [
+      "Do not overhead irrigate",
+      "Do not allow dense canopy"
+    ]
+  },
+
+  "Grape___healthy": {
+    "common_name": "Healthy Grape",
+    "crop": "Grape",
+    "cause": "N/A",
+    "type": "Healthy",
+    "symptoms": ["No disease symptoms", "Healthy green leaves and normal berries"],
+    "severity": "None",
+    "spread_conditions": "N/A",
+    "medicines": [],
+    "organic_alternatives": ["Regular compost and balanced NPK fertilization"],
+    "prevention": [
+      "Annual pruning for airflow",
+      "Regular monitoring for downy and powdery mildew",
+      "Protect pruning wounds"
+    ],
+    "best_spray_time": "N/A",
+    "do_not": ["Do not over-irrigate"]
+  },
+
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "common_name": "Citrus Greening / HLB",
+    "crop": "Orange / Citrus",
+    "cause": "Bacterial — Candidatus Liberibacter asiaticus (spread by psyllid insect)",
+    "type": "Bacterial",
+    "symptoms": [
+      "Yellow mottling of leaves (blotchy mottle)",
+      "Asymmetric yellowing unlike nutrient deficiency",
+      "Small lopsided bitter fruits",
+      "Premature fruit drop",
+      "Twig and branch dieback"
+    ],
+    "severity": "Extremely High — No cure, kills tree",
+    "spread_conditions": "Spread by Asian citrus psyllid insect, warm climate",
+    "medicines": [
+      {"name": "Imidacloprid (for psyllid control)", "dose": "0.5ml per litre", "frequency": "Every 21 days", "type": "Chemical"},
+      {"name": "Oxytetracycline (antibiotic injection)", "dose": "As per label", "frequency": "Twice yearly", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Neem oil spray for psyllid control (5ml per litre)",
+      "Release of beneficial insects (parasitic wasps)"
+    ],
+    "prevention": [
+      "Use certified disease-free nursery plants",
+      "Control psyllid population with insecticides",
+      "Remove and destroy infected trees immediately",
+      "Quarantine new plant material",
+      "Regular monitoring for psyllid insects"
+    ],
+    "best_spray_time": "Early morning for psyllid control",
+    "do_not": [
+      "Do not move plant material from infected areas",
+      "Do not keep infected trees — they spread disease",
+      "Do not ignore early symptoms"
+    ]
+  },
+
+  "Peach___Bacterial_spot": {
+    "common_name": "Peach Bacterial Spot",
+    "crop": "Peach",
+    "cause": "Bacterial — Xanthomonas arboricola pv. pruni",
+    "type": "Bacterial",
+    "symptoms": [
+      "Small water-soaked spots on leaves turning purple-brown",
+      "Spots with yellow halo, centers fall out (shot-hole)",
+      "Sunken dark spots on fruit",
+      "Cracking of fruit surface",
+      "Severe defoliation in wet seasons"
+    ],
+    "severity": "High",
+    "spread_conditions": "Warm rainy weather (25-30°C), wind-driven rain spreads bacteria",
+    "medicines": [
+      {"name": "Copper hydroxide", "dose": "2g per litre", "frequency": "Every 7-10 days in wet weather", "type": "Chemical"},
+      {"name": "Oxytetracycline", "dose": "As per label", "frequency": "Every 7 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Copper-based bactericide",
+      "Bordeaux mixture (0.5%)"
+    ],
+    "prevention": [
+      "Plant resistant peach varieties",
+      "Avoid overhead irrigation",
+      "Prune for good air circulation",
+      "Apply copper sprays before rainy season",
+      "Remove infected plant debris"
+    ],
+    "best_spray_time": "Before rain forecast, early morning",
+    "do_not": [
+      "Do not overhead irrigate",
+      "Do not use copper excessively — causes phytotoxicity"
+    ]
+  },
+
+  "Peach___healthy": {
+    "common_name": "Healthy Peach",
+    "crop": "Peach",
+    "cause": "N/A",
+    "type": "Healthy",
+    "symptoms": ["No disease symptoms", "Healthy green leaves"],
+    "severity": "None",
+    "spread_conditions": "N/A",
+    "medicines": [],
+    "organic_alternatives": ["Regular organic fertilization"],
+    "prevention": [
+      "Annual pruning",
+      "Monitor for brown rot during fruit development",
+      "Balanced irrigation"
+    ],
+    "best_spray_time": "N/A",
+    "do_not": ["Do not over-water"]
+  },
+
+  "Pepper,_bell___Bacterial_spot": {
+    "common_name": "Pepper Bacterial Spot",
+    "crop": "Bell Pepper",
+    "cause": "Bacterial — Xanthomonas campestris pv. vesicatoria",
+    "type": "Bacterial",
+    "symptoms": [
+      "Small water-soaked spots on leaves and fruit",
+      "Spots turn brown with yellow halo",
+      "Raised scab-like lesions on fruit",
+      "Premature defoliation",
+      "Fruit becomes unmarketable"
+    ],
+    "severity": "High",
+    "spread_conditions": "Warm wet weather (25-30°C), overhead irrigation, infected seed",
+    "medicines": [
+      {"name": "Copper hydroxide", "dose": "2g per litre", "frequency": "Every 7 days in wet weather", "type": "Chemical"},
+      {"name": "Streptomycin sulfate", "dose": "As per label", "frequency": "Every 5-7 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Copper-based bactericide spray",
+      "Neem oil (5ml per litre)"
+    ],
+    "prevention": [
+      "Use certified disease-free seeds",
+      "Hot water seed treatment (50°C for 25 minutes)",
+      "Avoid overhead irrigation",
+      "Crop rotation (3 years)",
+      "Remove and destroy infected plants"
+    ],
+    "best_spray_time": "Early morning, before rain",
+    "do_not": [
+      "Do not use infected seed",
+      "Do not overhead irrigate",
+      "Do not handle plants when wet"
+    ]
+  },
+
+  "Pepper,_bell___healthy": {
+    "common_name": "Healthy Bell Pepper",
+    "crop": "Bell Pepper",
+    "cause": "N/A",
+    "type": "Healthy",
+    "symptoms": ["No disease symptoms", "Dark green healthy leaves"],
+    "severity": "None",
+    "spread_conditions": "N/A",
+    "medicines": [],
+    "organic_alternatives": ["Regular compost application"],
+    "prevention": [
+      "Use certified seeds",
+      "Proper spacing for air circulation",
+      "Drip irrigation preferred over overhead"
+    ],
+    "best_spray_time": "N/A",
+    "do_not": ["Do not over-water"]
+  },
+
+  "Potato___Early_blight": {
+    "common_name": "Potato Early Blight",
+    "crop": "Potato",
+    "cause": "Fungal — Alternaria solani",
+    "type": "Fungal",
+    "symptoms": [
+      "Dark brown circular spots with concentric rings (target-board pattern)",
+      "Yellow halo around spots",
+      "Spots appear on older lower leaves first",
+      "Leaves turn yellow and drop"
+    ],
+    "severity": "Moderate to High",
+    "spread_conditions": "Warm temperatures (24-29°C), high humidity, plant stress",
+    "medicines": [
+      {"name": "Mancozeb 75% WP", "dose": "2.5g per litre", "frequency": "Every 10-14 days", "type": "Chemical"},
+      {"name": "Copper oxychloride", "dose": "3g per litre", "frequency": "Every 7-10 days", "type": "Chemical"},
+      {"name": "Chlorothalonil", "dose": "2g per litre", "frequency": "Every 7-14 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Neem oil spray (5ml per litre)",
+      "Trichoderma viride application",
+      "Bordeaux mixture (1%)"
+    ],
+    "prevention": [
+      "Use certified disease-free seed tubers",
+      "Crop rotation every season",
+      "Avoid overhead irrigation",
+      "Remove infected plant debris after harvest",
+      "Maintain proper plant spacing"
+    ],
+    "best_spray_time": "Early morning or evening",
+    "do_not": [
+      "Do not spray during rain",
+      "Do not overwater",
+      "Do not use same fungicide repeatedly (resistance)"
+    ]
+  },
+
+  "Potato___Late_blight": {
+    "common_name": "Potato Late Blight",
+    "crop": "Potato",
+    "cause": "Oomycete — Phytophthora infestans",
+    "type": "Fungal (Oomycete)",
+    "symptoms": [
+      "Water-soaked pale green spots on leaves",
+      "Spots turn dark brown to black rapidly",
+      "White cottony growth on underside of leaves in humid conditions",
+      "Infected tubers show reddish-brown rot",
+      "Entire field can be destroyed within days"
+    ],
+    "severity": "Extremely High — can destroy entire crop",
+    "spread_conditions": "Cool wet weather (10-20°C), high humidity >90%, fog",
+    "medicines": [
+      {"name": "Metalaxyl + Mancozeb", "dose": "2.5g per litre", "frequency": "Every 7 days", "type": "Chemical"},
+      {"name": "Cymoxanil + Mancozeb", "dose": "2.5g per litre", "frequency": "Every 7 days", "type": "Chemical"},
+      {"name": "Dimethomorph", "dose": "1g per litre", "frequency": "Every 7-10 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Copper hydroxide spray (2g per litre)",
+      "Bordeaux mixture (1%) as protectant"
+    ],
+    "prevention": [
+      "Plant resistant varieties",
+      "Use certified disease-free seed tubers",
+      "Avoid overhead irrigation",
+      "Hill up soil around plants",
+      "Destroy volunteer potato plants",
+      "Monitor daily during cool wet weather"
+    ],
+    "best_spray_time": "Apply before infection — preventive spraying essential",
+    "do_not": [
+      "Do not delay treatment — disease spreads within 24 hours",
+      "Do not compost infected plant material",
+      "Do not plant infected tubers"
+    ]
+  },
+
+  "Potato___healthy": {
+    "common_name": "Healthy Potato",
+    "crop": "Potato",
+    "cause": "N/A",
+    "type": "Healthy",
+    "symptoms": ["No disease symptoms", "Healthy dark green leaves"],
+    "severity": "None",
+    "spread_conditions": "N/A",
+    "medicines": [],
+    "organic_alternatives": ["Balanced NPK fertilization"],
+    "prevention": [
+      "Use certified seed tubers",
+      "Practice crop rotation",
+      "Monitor weekly for blight symptoms"
+    ],
+    "best_spray_time": "N/A",
+    "do_not": ["Do not use infected tubers for planting"]
+  },
+
+  "Raspberry___healthy": {
+    "common_name": "Healthy Raspberry",
+    "crop": "Raspberry",
+    "cause": "N/A",
+    "type": "Healthy",
+    "symptoms": ["No disease symptoms"],
+    "severity": "None",
+    "spread_conditions": "N/A",
+    "medicines": [],
+    "organic_alternatives": ["Organic compost mulch"],
+    "prevention": [
+      "Annual cane management and pruning",
+      "Good drainage maintenance",
+      "Monitor for botrytis during fruiting"
+    ],
+    "best_spray_time": "N/A",
+    "do_not": ["Do not over-irrigate"]
+  },
+
+  "Soybean___healthy": {
+    "common_name": "Healthy Soybean",
+    "crop": "Soybean",
+    "cause": "N/A",
+    "type": "Healthy",
+    "symptoms": ["No disease symptoms", "Healthy trifoliate leaves"],
+    "severity": "None",
+    "spread_conditions": "N/A",
+    "medicines": [],
+    "organic_alternatives": ["Rhizobium inoculation for nitrogen fixation"],
+    "prevention": [
+      "Use certified seeds",
+      "Crop rotation with non-legumes",
+      "Monitor for soybean rust and frogeye leaf spot"
+    ],
+    "best_spray_time": "N/A",
+    "do_not": ["Do not plant in waterlogged fields"]
+  },
+
+  "Squash___Powdery_mildew": {
+    "common_name": "Squash Powdery Mildew",
+    "crop": "Squash",
+    "cause": "Fungal — Podosphaera xanthii / Erysiphe cichoracearum",
+    "type": "Fungal",
+    "symptoms": [
+      "White powdery coating on upper leaf surface",
+      "Powdery patches spread to cover entire leaf",
+      "Leaves turn yellow and dry out",
+      "Premature senescence of leaves",
+      "Reduced fruit quality and yield"
+    ],
+    "severity": "Moderate to High",
+    "spread_conditions": "Warm dry weather with moderate humidity, poor air circulation",
+    "medicines": [
+      {"name": "Sulfur 80% WP", "dose": "3g per litre", "frequency": "Every 7-10 days", "type": "Chemical"},
+      {"name": "Hexaconazole", "dose": "1ml per litre", "frequency": "Every 14 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Neem oil spray (5ml per litre)",
+      "Baking soda + soap solution (5g + 2ml per litre)",
+      "Potassium bicarbonate spray"
+    ],
+    "prevention": [
+      "Plant resistant varieties",
+      "Proper spacing for air circulation",
+      "Avoid excessive nitrogen fertilization",
+      "Remove heavily infected leaves"
+    ],
+    "best_spray_time": "Early morning",
+    "do_not": [
+      "Do not apply sulfur when temperature above 32°C",
+      "Do not overhead water in evenings"
+    ]
+  },
+
+  "Strawberry___Leaf_scorch": {
+    "common_name": "Strawberry Leaf Scorch",
+    "crop": "Strawberry",
+    "cause": "Fungal — Diplocarpon earlianum",
+    "type": "Fungal",
+    "symptoms": [
+      "Small dark purple irregular spots on leaves",
+      "Spots merge giving scorched appearance",
+      "Leaf margins turn brown and dry",
+      "Infected leaves wither and die",
+      "Reduced plant vigor and yield"
+    ],
+    "severity": "Moderate",
+    "spread_conditions": "Warm wet weather, overhead irrigation, dense planting",
+    "medicines": [
+      {"name": "Captan 50% WP", "dose": "2g per litre", "frequency": "Every 10-14 days", "type": "Chemical"},
+      {"name": "Myclobutanil", "dose": "1ml per litre", "frequency": "Every 14 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Neem oil spray (5ml per litre)",
+      "Copper-based fungicide"
+    ],
+    "prevention": [
+      "Use certified disease-free transplants",
+      "Avoid overhead irrigation",
+      "Proper plant spacing",
+      "Remove infected leaves promptly",
+      "Mulch around plants"
+    ],
+    "best_spray_time": "Early morning",
+    "do_not": [
+      "Do not overhead irrigate",
+      "Do not handle plants when wet"
+    ]
+  },
+
+  "Strawberry___healthy": {
+    "common_name": "Healthy Strawberry",
+    "crop": "Strawberry",
+    "cause": "N/A",
+    "type": "Healthy",
+    "symptoms": ["No disease symptoms", "Bright green healthy leaves"],
+    "severity": "None",
+    "spread_conditions": "N/A",
+    "medicines": [],
+    "organic_alternatives": ["Balanced organic fertilization"],
+    "prevention": [
+      "Use drip irrigation",
+      "Mulching to prevent soil splash",
+      "Regular monitoring for botrytis"
+    ],
+    "best_spray_time": "N/A",
+    "do_not": ["Do not overhead irrigate during fruiting"]
+  },
+
+  "Tomato___Bacterial_spot": {
+    "common_name": "Tomato Bacterial Spot",
+    "crop": "Tomato",
+    "cause": "Bacterial — Xanthomonas campestris pv. vesicatoria",
+    "type": "Bacterial",
+    "symptoms": [
+      "Small water-soaked spots on leaves",
+      "Spots turn brown with yellow halo",
+      "Raised scab-like spots on green fruit",
+      "Severe defoliation in wet weather",
+      "Fruit becomes unmarketable"
+    ],
+    "severity": "High",
+    "spread_conditions": "Warm wet weather (25-30°C), wind-driven rain, overhead irrigation",
+    "medicines": [
+      {"name": "Copper hydroxide", "dose": "2g per litre", "frequency": "Every 7 days", "type": "Chemical"},
+      {"name": "Streptomycin sulfate", "dose": "As per label", "frequency": "Every 5-7 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Copper-based bactericide",
+      "Neem oil (5ml per litre)"
+    ],
+    "prevention": [
+      "Use certified disease-free seeds",
+      "Hot water seed treatment (50°C for 25 minutes)",
+      "Avoid overhead irrigation",
+      "Crop rotation (3 years)",
+      "Remove infected plants"
+    ],
+    "best_spray_time": "Early morning before rain forecast",
+    "do_not": [
+      "Do not use infected seed",
+      "Do not handle plants when wet",
+      "Do not overhead irrigate"
+    ]
+  },
+
+  "Tomato___Early_blight": {
+    "common_name": "Tomato Early Blight",
+    "crop": "Tomato",
+    "cause": "Fungal — Alternaria solani",
+    "type": "Fungal",
+    "symptoms": [
+      "Dark brown circular spots with concentric rings on older leaves",
+      "Yellow halo surrounding spots",
+      "Leaves turn yellow and drop",
+      "Dark leathery lesions at stem end of fruit",
+      "Collar rot at base of seedlings"
+    ],
+    "severity": "Moderate to High",
+    "spread_conditions": "Warm temperatures (24-29°C), high humidity, stressed plants",
+    "medicines": [
+      {"name": "Mancozeb 75% WP", "dose": "2.5g per litre", "frequency": "Every 10-14 days", "type": "Chemical"},
+      {"name": "Copper oxychloride", "dose": "3g per litre", "frequency": "Every 7-10 days", "type": "Chemical"},
+      {"name": "Azoxystrobin", "dose": "1ml per litre", "frequency": "Every 14 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Neem oil spray (5ml per litre)",
+      "Trichoderma viride application",
+      "Bordeaux mixture (1%)"
+    ],
+    "prevention": [
+      "Use certified disease-free seeds",
+      "Crop rotation every season",
+      "Avoid overhead irrigation — use drip",
+      "Remove infected lower leaves",
+      "Maintain proper plant spacing",
+      "Stake plants for better airflow"
+    ],
+    "best_spray_time": "Early morning or evening",
+    "do_not": [
+      "Do not spray during rain",
+      "Do not overwater",
+      "Do not use same fungicide class repeatedly"
+    ]
+  },
+
+  "Tomato___Late_blight": {
+    "common_name": "Tomato Late Blight",
+    "crop": "Tomato",
+    "cause": "Oomycete — Phytophthora infestans",
+    "type": "Fungal (Oomycete)",
+    "symptoms": [
+      "Large water-soaked dark green to brown patches on leaves",
+      "White fuzzy growth on underside of leaves in humid conditions",
+      "Brown greasy patches on stems",
+      "Brown firm rot on fruit",
+      "Entire plant collapses rapidly"
+    ],
+    "severity": "Extremely High — can destroy entire crop",
+    "spread_conditions": "Cool wet weather (10-20°C), humidity above 90%, nighttime fog",
+    "medicines": [
+      {"name": "Metalaxyl + Mancozeb", "dose": "2.5g per litre", "frequency": "Every 7 days preventively", "type": "Chemical"},
+      {"name": "Cymoxanil + Mancozeb", "dose": "2.5g per litre", "frequency": "Every 7 days", "type": "Chemical"},
+      {"name": "Fluopicolide", "dose": "1ml per litre", "frequency": "Every 7-10 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Copper hydroxide spray (2g per litre)",
+      "Bordeaux mixture (1%) as protectant"
+    ],
+    "prevention": [
+      "Plant resistant varieties",
+      "Use drip irrigation only",
+      "Stake plants for airflow",
+      "Remove infected plant parts immediately",
+      "Avoid working in field when plants are wet",
+      "Monitor daily during cool wet weather"
+    ],
+    "best_spray_time": "Before infection — preventive application is critical",
+    "do_not": [
+      "Do not delay treatment — spreads within hours",
+      "Do not compost infected material",
+      "Do not work in wet field — spreads on boots"
+    ]
+  },
+
+  "Tomato___Leaf_Mold": {
+    "common_name": "Tomato Leaf Mold",
+    "crop": "Tomato",
+    "cause": "Fungal — Passalora fulva (Cladosporium fulvum)",
+    "type": "Fungal",
+    "symptoms": [
+      "Pale greenish-yellow spots on upper leaf surface",
+      "Olive-green to grayish-brown velvety mold on underside",
+      "Infected leaves curl upward and wither",
+      "Severe cases cause complete defoliation",
+      "Common in greenhouse tomatoes"
+    ],
+    "severity": "High in greenhouse/polyhouse",
+    "spread_conditions": "High humidity (above 85%), poor ventilation, temperatures 20-25°C",
+    "medicines": [
+      {"name": "Chlorothalonil", "dose": "2g per litre", "frequency": "Every 7-14 days", "type": "Chemical"},
+      {"name": "Mancozeb 75% WP", "dose": "2.5g per litre", "frequency": "Every 10 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Copper-based fungicide",
+      "Improve greenhouse ventilation"
+    ],
+    "prevention": [
+      "Improve greenhouse/polyhouse ventilation",
+      "Reduce humidity by spacing plants",
+      "Avoid wetting foliage",
+      "Plant resistant varieties",
+      "Remove infected leaves immediately"
+    ],
+    "best_spray_time": "Early morning, ensure good air circulation after spraying",
+    "do_not": [
+      "Do not allow humidity to exceed 85%",
+      "Do not crowd plants",
+      "Do not water foliage in evening"
+    ]
+  },
+
+  "Tomato___Septoria_leaf_spot": {
+    "common_name": "Septoria Leaf Spot",
+    "crop": "Tomato",
+    "cause": "Fungal — Septoria lycopersici",
+    "type": "Fungal",
+    "symptoms": [
+      "Small circular spots with dark brown borders and gray centers",
+      "Tiny black dots (pycnidia) visible in center of spots",
+      "Starts on lower leaves, moves upward",
+      "Severe yellowing and defoliation",
+      "Does not affect fruit directly"
+    ],
+    "severity": "High — causes severe defoliation",
+    "spread_conditions": "Warm wet weather (20-25°C), rain splash, overhead irrigation",
+    "medicines": [
+      {"name": "Chlorothalonil", "dose": "2g per litre", "frequency": "Every 7-10 days", "type": "Chemical"},
+      {"name": "Mancozeb 75% WP", "dose": "2.5g per litre", "frequency": "Every 10 days", "type": "Chemical"},
+      {"name": "Copper oxychloride", "dose": "3g per litre", "frequency": "Every 7-10 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Neem oil spray (5ml per litre)",
+      "Copper-based fungicide",
+      "Trichoderma application"
+    ],
+    "prevention": [
+      "Remove infected lower leaves",
+      "Use drip irrigation not overhead",
+      "Mulch to prevent soil splash",
+      "Crop rotation (2-3 years)",
+      "Use certified disease-free seeds"
+    ],
+    "best_spray_time": "Early morning",
+    "do_not": [
+      "Do not overhead irrigate",
+      "Do not work in field when wet",
+      "Do not skip lower leaf removal"
+    ]
+  },
+
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "common_name": "Two-Spotted Spider Mite",
+    "crop": "Tomato",
+    "cause": "Pest (Arachnid) — Tetranychus urticae",
+    "type": "Pest",
+    "symptoms": [
+      "Tiny yellow or white stippling on upper leaf surface",
+      "Fine webbing on underside of leaves",
+      "Leaves turn bronze, dry and fall",
+      "Visible tiny mites (red/green dots) on underside",
+      "Stunted growth in severe infestation"
+    ],
+    "severity": "High in dry hot conditions",
+    "spread_conditions": "Hot dry weather (above 30°C), low humidity, dusty conditions, drought stress",
+    "medicines": [
+      {"name": "Abamectin", "dose": "0.5ml per litre", "frequency": "Every 7 days", "type": "Chemical"},
+      {"name": "Spiromesifen", "dose": "1ml per litre", "frequency": "Every 7-10 days", "type": "Chemical"},
+      {"name": "Fenpyroximate", "dose": "1ml per litre", "frequency": "Every 7 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Neem oil spray (5ml per litre) — coat underside of leaves",
+      "Water spray to knock off mites",
+      "Release predatory mites (Phytoseiulus persimilis)"
+    ],
+    "prevention": [
+      "Maintain adequate soil moisture",
+      "Avoid dusty conditions near field",
+      "Avoid broad-spectrum insecticides that kill natural predators",
+      "Inspect undersides of leaves weekly",
+      "Remove heavily infested leaves"
+    ],
+    "best_spray_time": "Early morning, focus spray on leaf undersides",
+    "do_not": [
+      "Do not apply in hot midday sun",
+      "Do not allow drought stress",
+      "Do not use broad-spectrum insecticides unnecessarily"
+    ]
+  },
+
+  "Tomato___Target_Spot": {
+    "common_name": "Tomato Target Spot",
+    "crop": "Tomato",
+    "cause": "Fungal — Corynespora cassiicola",
+    "type": "Fungal",
+    "symptoms": [
+      "Brown circular spots with concentric rings (target appearance)",
+      "Yellow halo around spots",
+      "Affects leaves, stems and fruit",
+      "Premature defoliation",
+      "Dark sunken spots on fruit"
+    ],
+    "severity": "Moderate to High",
+    "spread_conditions": "Warm humid weather (24-30°C), high humidity, poor air circulation",
+    "medicines": [
+      {"name": "Azoxystrobin", "dose": "1ml per litre", "frequency": "Every 14 days", "type": "Chemical"},
+      {"name": "Chlorothalonil", "dose": "2g per litre", "frequency": "Every 7-10 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Neem oil spray (5ml per litre)",
+      "Copper-based fungicide"
+    ],
+    "prevention": [
+      "Proper plant spacing",
+      "Drip irrigation preferred",
+      "Remove infected leaves",
+      "Crop rotation"
+    ],
+    "best_spray_time": "Early morning",
+    "do_not": [
+      "Do not overhead irrigate",
+      "Do not crowd plants"
+    ]
+  },
+
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "common_name": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+    "crop": "Tomato",
+    "cause": "Viral — Tomato Yellow Leaf Curl Virus (spread by whitefly Bemisia tabaci)",
+    "type": "Viral",
+    "symptoms": [
+      "Upward curling and cupping of leaves",
+      "Severe yellowing of leaf margins",
+      "Stunted plant growth",
+      "Flower drop and poor fruit set",
+      "Small distorted fruits"
+    ],
+    "severity": "Very High — No cure once infected",
+    "spread_conditions": "Spread by whitefly (Bemisia tabaci), hot dry weather favors whitefly",
+    "medicines": [
+      {"name": "Imidacloprid (for whitefly control)", "dose": "0.5ml per litre", "frequency": "Every 7-10 days", "type": "Chemical"},
+      {"name": "Thiamethoxam", "dose": "0.5g per litre", "frequency": "Every 10 days", "type": "Chemical"}
+    ],
+    "organic_alternatives": [
+      "Neem oil spray for whitefly (5ml per litre)",
+      "Yellow sticky traps for whitefly monitoring",
+      "Reflective mulch to repel whiteflies"
+    ],
+    "prevention": [
+      "Plant resistant/tolerant varieties",
+      "Use insect-proof nets in nursery",
+      "Control whitefly population strictly",
+      "Remove and destroy infected plants immediately",
+      "Avoid planting near infected fields"
+    ],
+    "best_spray_time": "Early morning for whitefly control",
+    "do_not": [
+      "Do not keep infected plants — remove immediately",
+      "Do not transplant infected seedlings",
+      "Do not skip whitefly monitoring"
+    ]
+  },
+
+  "Tomato___Tomato_mosaic_virus": {
+    "common_name": "Tomato Mosaic Virus (ToMV)",
+    "crop": "Tomato",
+    "cause": "Viral — Tomato Mosaic Virus (contact transmitted, seed-borne)",
+    "type": "Viral",
+    "symptoms": [
+      "Light and dark green mosaic mottling on leaves",
+      "Leaf distortion and curling",
+      "Stunted plant growth",
+      "Yellow streaking on leaves",
+      "Reduced fruit quality and yield"
+    ],
+    "severity": "High — No cure once infected",
+    "spread_conditions": "Spread by contact (hands, tools), seed transmission, grafting",
+    "medicines": [
+      {"name": "No chemical cure available", "dose": "N/A", "frequency": "N/A", "type": "N/A"}
+    ],
+    "organic_alternatives": [
+      "Milk spray (10% dilution) may reduce spread",
+      "Remove and destroy infected plants"
+    ],
+    "prevention": [
+      "Use certified virus-free seeds",
+      "Hot water seed treatment (70°C dry or 50°C wet)",
+      "Wash hands with soap before handling plants",
+      "Sanitize tools with bleach solution (10%)",
+      "Control aphids and other vectors",
+      "Remove infected plants immediately"
+    ],
+    "best_spray_time": "N/A — focus on prevention and sanitation",
+    "do_not": [
+      "Do not smoke near tomato plants (tobacco carries virus)",
+      "Do not handle plants without washing hands",
+      "Do not use infected seeds"
+    ]
+  },
+
+  "Tomato___healthy": {
+    "common_name": "Healthy Tomato",
+    "crop": "Tomato",
+    "cause": "N/A",
+    "type": "Healthy",
+    "symptoms": ["No disease symptoms", "Dark green healthy leaves", "Normal fruit development"],
+    "severity": "None",
+    "spread_conditions": "N/A",
+    "medicines": [],
+    "organic_alternatives": ["Regular compost and balanced NPK fertilization"],
+    "prevention": [
+      "Use certified seeds",
+      "Drip irrigation preferred",
+      "Stake plants for airflow",
+      "Monitor weekly for early disease signs",
+      "Crop rotation every season"
+    ],
+    "best_spray_time": "N/A",
+    "do_not": [
+      "Do not overhead irrigate",
+      "Do not over-fertilize with nitrogen",
+      "Do not skip weekly monitoring"
+    ]
+  }
+}

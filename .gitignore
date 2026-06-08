@@ -1,0 +1,19 @@
+# Secrets and local data
+.streamlit/secrets.toml
+.env
+*.db
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Model artifacts (large — keep locally or use LFS)
+# *.keras
+*.h5
+temp_saved_model/
+
+# OS
+.DS_Store
+Thumbs.db
